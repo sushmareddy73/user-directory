@@ -15,3 +15,12 @@ data/*.db
 # OS
 .vs/
 .vscode/
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+# Visual Studio user files
+*.csproj.user
+
