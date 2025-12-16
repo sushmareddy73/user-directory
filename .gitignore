@@ -1,0 +1,17 @@
+# .NET
+bin/
+obj/
+
+# Node
+node_modules/
+dist/
+
+# SQLite database
+data/*.db
+
+# Environment files
+.env
+
+# OS
+.vs/
+.vscode/
